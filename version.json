@@ -1,5 +1,5 @@
 {
-  "version": "1.42.1",
+  "version": "1.42.2",
   "published": "2026-12-05",
   "files": {
     "windows": {
@@ -16,17 +16,17 @@
     },
     "android": {
       "file": "Snapshore-Android.apk",
-      "version": "1.42.1",
+      "version": "1.42.2",
       "size": 2670108,
-      "sha256": "4797f1dd4c858dab9f84e4b430b437d2e87f871c10a22d43d56ded97c9af4365",
-      "versionCode": 76
+      "sha256": "0d37fb23b80bc6fb1401df625030ae9c0c1445c25736a4b85a31c278c33ee003",
+      "versionCode": 77
     },
     "ios": {
       "file": "Snapshore-iOS-unsigned.ipa",
-      "version": "1.42.0",
-      "size": 992330,
-      "sha256": "1aa444fe9db9b545616872e0a691ee87aeda1c449475cae44df4e130c8ded4f1",
-      "build": 80
+      "version": "1.42.2",
+      "size": 990948,
+      "sha256": "cbeacf2b0c5be512508f3fb0f7a884ec0fb2da3b9db4d4b50e831dee894cf541",
+      "build": 81
     }
   }
 }
