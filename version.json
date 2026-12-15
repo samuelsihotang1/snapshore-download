@@ -1,12 +1,12 @@
 {
-  "version": "1.43.0",
-  "published": "2026-12-10",
+  "version": "1.43.1",
+  "published": "2026-12-14",
   "files": {
     "windows": {
       "file": "Snapshore-Windows-Setup.exe",
-      "version": "1.43.0",
-      "size": 41241191,
-      "sha256": "d0105bac5b78f6052ea01f4b9f9651f430bd3b43619c65e129448ebef2f47e56"
+      "version": "1.43.1",
+      "size": 41255667,
+      "sha256": "fe36554d5bf72f8fc5dd88652951e58541114154ed332d0c841f692e32118174"
     },
     "macos": {
       "file": "Snapshore-macOS.zip",
@@ -16,17 +16,10 @@
     },
     "android": {
       "file": "Snapshore-Android.apk",
-      "version": "1.43.0",
-      "size": 2669616,
-      "sha256": "d0fa18a4372e4e36cc45e8b64d02f6bf30f4cbae606931ac2c1058ed54144963",
-      "versionCode": 79
-    },
-    "ios": {
-      "file": "Snapshore-iOS-unsigned.ipa",
-      "version": "1.43.0",
-      "size": 1007859,
-      "sha256": "773bab204aba1bc3defdf922386e637e983b6597744c1e9f6d408657a1630aec",
-      "build": 83
+      "version": "1.43.1",
+      "size": 2646292,
+      "sha256": "01dc485ee6bf164f5ab7b8ba24714c7da0ca46f8b19b38dd3bb12ba66598d804",
+      "versionCode": 80
     }
   }
 }

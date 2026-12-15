@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Snapshore — Bring your photos home</title>
-<meta name="description" content="Move photos from your phone to your laptop over a cable or Wi-Fi. Every file is verified with SHA-256 before anything is deleted from the phone. No account, no internet, no cloud.">
+<meta name="description" content="Move photos from your phone to your laptop by cable, hotspot or the same Wi-Fi. Every file is checked to be an exact match before anything leaves the phone. No account, no internet, no cloud.">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E100D" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='%230B0B0B'/%3E%3Cpath d='M23.29 50.85Q20.87 50.85 18.65 50.2Q16.44 49.56 14.6 48.36Q12.76 47.18 11.39 45.51L14.95 41.93Q16.58 43.88 18.68 44.83Q20.79 45.79 23.4 45.79Q26 45.79 27.4 44.9Q28.81 44.01 28.81 42.37Q28.81 40.77 27.67 39.87Q26.53 38.98 24.74 38.4Q22.94 37.82 20.94 37.25Q18.95 36.68 17.15 35.76Q15.36 34.83 14.22 33.2Q13.08 31.57 13.08 28.93Q13.08 26.28 14.36 24.34Q15.63 22.42 17.97 21.35Q20.31 20.29 23.56 20.29Q27 20.29 29.69 21.5Q32.39 22.73 34.13 25.13L30.57 28.7Q29.28 27.07 27.48 26.21Q25.67 25.35 23.37 25.35Q20.98 25.35 19.7 26.2Q18.41 27.05 18.41 28.5Q18.41 29.96 19.55 30.78Q20.69 31.6 22.48 32.14Q24.28 32.68 26.27 33.27Q28.26 33.85 30.06 34.84Q31.86 35.83 32.99 37.5Q34.13 39.16 34.13 41.9Q34.13 46.02 31.2 48.44Q28.28 50.85 23.29 50.85Z' fill='%23FFFFFF'/%3E%3Ccircle cx='47' cy='17' r='7.14' fill='%23ACE279'/%3E%3C/svg%3E">
@@ -87,6 +87,7 @@ h1 em,h2 em{font-family:var(--font-serif);font-style:italic;font-size:1.08em;let
 .btn .circle{width:34px;height:34px;border-radius:50%;background:var(--white);color:var(--on-lime);display:grid;place-items:center;flex:none}
 .btn.lg .circle{width:38px;height:38px}
 .btn.dark .circle{background:var(--lime)}
+.btn:disabled{cursor:default;opacity:.6}
 .btn.block{display:flex;width:100%;justify-content:space-between;padding-left:24px}
 
 /* hero */
@@ -244,7 +245,7 @@ footer .credit{font-size:12px;line-height:1.6}
           <span class="tag">Windows</span><span class="tag">Mac</span><span class="tag">Android</span><span class="tag">iPhone</span>
         </div>
         <h1>Bring your photos <em>home</em></h1>
-        <p class="lead">Snapshore moves the photos and videos on your phone to your laptop over a data cable or the same Wi-Fi. Then, if you want, it deletes from the phone only what is proven safe on the laptop.</p>
+        <p class="lead">Phone full, but afraid to delete? Snapshore moves your photos and videos to your own laptop. Once every copy is checked to be an exact match, you can free up your phone.</p>
         <div class="cta">
           <a class="btn lime lg arrow" href="#download" id="heroDl"><span id="heroLabel">Download Snapshore</span><span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
           <a class="btn glass lg" href="#how">See how it works</a>
@@ -257,7 +258,7 @@ footer .credit{font-size:12px;line-height:1.6}
           <div><b>59</b><span>Only on the phone</span></div>
         </div>
         <ul>
-          <li><svg class="ico"><use href="#i-shield"/></svg>Every file checked with SHA-256</li>
+          <li><svg class="ico"><use href="#i-shield"/></svg>Every file checked to be an exact match</li>
           <li><svg class="ico"><use href="#i-wifi"/></svg>Works with no internet</li>
           <li><svg class="ico"><use href="#i-trash"/></svg>Deletes only through your phone's Trash</li>
         </ul>
@@ -268,8 +269,8 @@ footer .credit{font-size:12px;line-height:1.6}
   <div class="stats">
     <div class="stat"><b>0</b><span>Accounts<br>to make</span></div>
     <div class="stat"><b>4</b><span>Systems,<br>one app each</span></div>
-    <div class="stat"><b>1</b><span>MiB at a time,<br>even for videos</span></div>
-    <div class="stat"><b>30</b><span>Days in Trash<br>before it is gone</span></div>
+    <div class="stat"><b>1</b><span>MiB at a time,<br>even for long videos</span></div>
+    <div class="stat"><b>30</b><span>Days in Trash<br>before it's gone</span></div>
   </div>
 </div>
 
@@ -278,13 +279,13 @@ footer .credit{font-size:12px;line-height:1.6}
     <div class="sec-head">
       <span class="eyebrow">How it works</span>
       <h2>Four steps, and nothing <em>leaves home</em></h2>
-      <p>Your photos go from the phone straight to the laptop and nowhere else. There is no cloud in between.</p>
+      <p>Your photos go straight from the phone to the laptop, nowhere else. No cloud in between.</p>
     </div>
     <div class="steps">
-      <div class="card step"><span class="n">01</span><h3>Connect</h3><p>Open Snapshore on both. Your laptop finds the phone on the same Wi-Fi, or over a data cable. Pair once with a short code.</p><div class="well"><svg class="ico"><use href="#i-wifi"/></svg></div></div>
-      <div class="card step"><span class="n">02</span><h3>Pick photos</h3><p>Move everything, or only what you choose. New photos are found on their own the next time you connect.</p><div class="well"><svg class="ico"><use href="#i-phone"/></svg></div></div>
-      <div class="card step"><span class="n">03</span><h3>Move</h3><p>Files stream across in small chunks, so even a phone with 4 GB of RAM never struggles with long videos.</p><div class="well"><svg class="ico"><use href="#i-transfer"/></svg></div></div>
-      <div class="card step"><span class="n">04</span><h3>Free your phone</h3><p>Turn it on, and the photos that are safe on the laptop go to the phone's Trash. The space is yours again.</p><div class="well"><svg class="ico"><use href="#i-trash"/></svg></div></div>
+      <div class="card step"><span class="n">01</span><h3>Connect</h3><p>Connect your phone and laptop by cable, hotspot or the same Wi-Fi, then scan the QR code once. That's it: your photos are ready to send.</p><div class="well"><svg class="ico"><use href="#i-wifi"/></svg></div></div>
+      <div class="card step"><span class="n">02</span><h3>Pick photos</h3><p>Move everything, or only what you choose. New photos turn up by themselves the next time you connect.</p><div class="well"><svg class="ico"><use href="#i-phone"/></svg></div></div>
+      <div class="card step"><span class="n">03</span><h3>Move</h3><p>Files go across in small pieces, so even a phone with 4 GB of RAM sends long videos without a struggle.</p><div class="well"><svg class="ico"><use href="#i-transfer"/></svg></div></div>
+      <div class="card step"><span class="n">04</span><h3>Free your phone</h3><p>When you want, the photos already safe on the laptop go to the phone's Trash. The space is yours again.</p><div class="well"><svg class="ico"><use href="#i-trash"/></svg></div></div>
     </div>
   </div>
 </section>
@@ -294,7 +295,7 @@ footer .credit{font-size:12px;line-height:1.6}
     <div class="sec-head">
       <span class="eyebrow">Your library</span>
       <h2>Then browse them <em>on your laptop</em></h2>
-      <p>A timeline of every photo, the places you took them on a world map, favourites and albums. All of it read from the files on your own disk.</p>
+      <p>Every photo by date, the places you took them on a world map, favourites and albums. All read from the files on your own disk.</p>
     </div>
     <div class="library">
       <figure class="big"><img src="img/1050.jpg" alt="Sea cliffs under a blue sky" loading="lazy"><figcaption><svg class="ico"><use href="#i-pin"/></svg>Santa Cruz · 2024</figcaption><span class="badge-safe"><i><svg class="ico"><use href="#i-check"/></svg></i>Safe</span></figure>
@@ -308,7 +309,7 @@ footer .credit{font-size:12px;line-height:1.6}
     <div class="feat">
       <div class="card"><div class="well"><svg class="ico"><use href="#i-image"/></svg></div><div><h3>Every photo, by date</h3><p>A timeline that stays smooth with tens of thousands of photos and videos.</p></div></div>
       <div class="card"><div class="well"><svg class="ico"><use href="#i-pin"/></svg></div><div><h3>Places, offline</h3><p>Read from the location stored in each photo, named from a city list inside the app.</p></div></div>
-      <div class="card"><div class="well"><svg class="ico"><use href="#i-plug"/></svg></div><div><h3>Cable or Wi-Fi</h3><p>Same Wi-Fi, a phone hotspot, a typed address, or a data cable for the fastest route.</p></div></div>
+      <div class="card"><div class="well"><svg class="ico"><use href="#i-plug"/></svg></div><div><h3>Cable, hotspot or Wi-Fi</h3><p>Connect whichever way is at hand. Once connected, your photos are ready to send.</p></div></div>
     </div>
   </div>
 </section>
@@ -318,14 +319,14 @@ footer .credit{font-size:12px;line-height:1.6}
     <div>
       <span class="eyebrow">Safety</span>
       <h2 style="margin-top:12px">Delete only what is <em>proven</em></h2>
-      <p class="muted" style="margin-top:14px;font-size:17px">Snapshore says "sent" while a file is travelling and "safe" only once it has been checked. Deleting from the phone is a separate choice, and it is off until you turn it on.</p>
-      <div class="note"><svg class="ico"><use href="#i-shield"/></svg><span>A partial file or a hash that does not match deletes nothing. The photo stays on your phone.</span></div>
+      <p class="muted" style="margin-top:14px;font-size:17px">Snapshore says "sent" while a file is on its way, and "safe" only once its copy is checked to be an exact match. Deleting from the phone is always your choice, and you confirm it on the phone.</p>
+      <div class="note"><svg class="ico"><use href="#i-shield"/></svg><span>A partial file or a copy that isn't an exact match deletes nothing. The photo stays on your phone.</span></div>
     </div>
     <ol>
-      <li><div><b>The laptop writes the file</b><span>and flushes it to disk.</span></div></li>
-      <li><div><b>The hashes match</b><span>The laptop's SHA-256 equals the phone's.</span></div></li>
-      <li><div><b>You turned deleting on</b><span>It is off by default, on every phone.</span></div></li>
-      <li><div><b>Your phone asks you</b><span>Android Trash or iPhone Recently Deleted, with the system's own confirmation.</span></div></li>
+      <li><div><b>The laptop writes the file</b><span>all the way to disk.</span></div></li>
+      <li><div><b>The copy is an exact match</b><span>The laptop's copy is checked against the phone's file.</span></div></li>
+      <li><div><b>You decide</b><span>Nothing is deleted until you ask.</span></div></li>
+      <li><div><b>Your phone asks you</b><span>You type DELETE, then the photos go to Android's Trash or the iPhone's Recently Deleted.</span></div></li>
     </ol>
   </div>
 </section>
@@ -343,15 +344,15 @@ footer .credit{font-size:12px;line-height:1.6}
         <span class="tag lime you">Your device</span>
         <div class="well"><svg class="ico"><use href="#i-laptop"/></svg></div>
         <h3>Windows</h3>
-        <p class="req">Windows 10 or 11, 64-bit. For an iPhone on a cable, also install Apple Devices from the Microsoft Store.</p>
-        <p class="meta">Snapshore-Windows-Setup.exe · 41.2 MB · v1.43.0</p>
+        <p class="req">Windows 10 or 11, 64-bit.</p>
+        <p class="meta">Snapshore-Windows-Setup.exe · 41.3 MB · v1.43.1</p>
         <a class="btn dark block arrow" href="Snapshore-Windows-Setup.exe" download>Download .exe<span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
       </div>
       <div class="card dev" data-os="mac">
         <span class="tag lime you">Your device</span>
         <div class="well"><svg class="ico"><use href="#i-laptop"/></svg></div>
         <h3>Mac</h3>
-        <p class="req">macOS 13 or later. Apple Silicon and Intel in one universal app.</p>
+        <p class="req">macOS 13 or later. One app for Apple Silicon and Intel.</p>
         <p class="meta">Snapshore-macOS.zip · 54.6 MB · v1.43.0</p>
         <a class="btn dark block arrow" href="Snapshore-macOS.zip" download>Download .zip<span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
       </div>
@@ -359,23 +360,24 @@ footer .credit{font-size:12px;line-height:1.6}
         <span class="tag lime you">Your device</span>
         <div class="well"><svg class="ico"><use href="#i-phone"/></svg></div>
         <h3>Android</h3>
-        <p class="req">Android 12 or later.</p>
-        <p class="meta">Snapshore-Android.apk · 2.7 MB · v1.43.0</p>
+        <p class="req">Android 12 or later. Snapshore is being submitted to Google Play; until it's there, get the APK here.</p>
+        <p class="meta">Snapshore-Android.apk · 2.6 MB · v1.43.1</p>
         <a class="btn dark block arrow" href="Snapshore-Android.apk" download>Download .apk<span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
       </div>
-      <div class="card dev" data-os="ios">
+      <div class="card dev" data-os="ios" id="iphone">
         <span class="tag lime you">Your device</span>
         <div class="well"><svg class="ico"><use href="#i-phone"/></svg></div>
         <h3>iPhone</h3>
-        <p class="req">iOS 17 or later. Installed from a Mac with Xcode and your Apple ID; the steps are below.</p>
-        <p class="meta">Snapshore-iOS-unsigned.ipa · 1.0 MB · v1.43.0</p>
-        <a class="btn dark block arrow" href="Snapshore-iOS-unsigned.ipa" download>Download .ipa<span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
+        <p class="req">iOS 17 or later. The iPhone app is ready to be submitted to the App Store.</p>
+        <p class="meta" id="wantLine">Want Snapshore on your iPhone? Tap once so we know you're waiting.</p>
+        <p class="meta" id="wantCount" aria-live="polite">Counting…</p>
+        <button type="button" class="btn dark block arrow" id="wantBtn">I want it on iPhone<span class="circle"><svg class="ico"><use href="#i-heart"/></svg></span></button>
       </div>
     </div>
 
     <div class="warnbox">
       <svg class="ico"><use href="#i-alert"/></svg>
-      <p><b>Not signed by a paid developer account yet.</b> Each system asks once before it opens Snapshore. The steps below show how to get past that. Version 1.43.0, last updated 11 December 2026.</p>
+      <p><b>Not signed by a paid developer account yet.</b> Windows and Mac ask once before they open Snapshore; the steps below show the way through. Version 1.43.1, last updated 15 December 2026.</p>
     </div>
 
     <details>
@@ -383,7 +385,7 @@ footer .credit{font-size:12px;line-height:1.6}
       <div class="body"><ol>
         <li>Run <code>Snapshore-Windows-Setup.exe</code>.</li>
         <li>If Windows SmartScreen says it protected your PC, choose <b>More info → Run anyway</b>.</li>
-        <li>The installer adds Snapshore to the Start menu, and installs Microsoft's WebView2 runtime first if your PC does not have it.</li>
+        <li>The installer adds Snapshore to the Start menu, and installs Microsoft's WebView2 runtime first if your PC doesn't have it.</li>
       </ol></div>
     </details>
     <details>
@@ -398,33 +400,20 @@ footer .credit{font-size:12px;line-height:1.6}
     <details>
       <summary>Install on Android</summary>
       <div class="body"><ol>
-        <li>Download the <code>.apk</code> in your phone's browser, or copy it over USB, then open it.</li>
-        <li>When Android asks, allow your browser or file manager to install unknown apps.</li>
-        <li>Open Snapshore and allow every permission it lists: photos and videos (all of them), notifications, and media management. It starts only once all are allowed.</li>
+        <li>Download the <code>.apk</code> in your phone's browser, then open it.</li>
+        <li>When Android asks, allow your browser to install apps from outside Play.</li>
+        <li>Open Snapshore and allow everything it asks for: photos and videos (all of them), where photos were taken, notifications and media management. It starts once all are allowed.</li>
+        <li>Updates: once Snapshore is on Google Play, Play keeps it up to date. Until then, download the newer APK from this page.</li>
       </ol></div>
-    </details>
-    <details>
-      <summary>Install on iPhone</summary>
-      <div class="body">
-        <p style="margin-bottom:10px">iOS installs only apps signed by an Apple ID. Without a paid developer account, the way in is your own Mac:</p>
-        <ol>
-          <li>In Xcode, sign in to your Apple ID (Settings → Accounts), then build Snapshore from its source: <code>cd ios &amp;&amp; xcodegen generate &amp;&amp; open Snapshore.xcodeproj</code>.</li>
-          <li>Under <b>Signing &amp; Capabilities</b>, pick your Apple ID team.</li>
-          <li>Connect the iPhone with a cable, unlock it and tap <b>Trust</b>. Turn on <b>Developer Mode</b> (Settings → Privacy &amp; Security), then press <b>Run</b> in Xcode.</li>
-          <li>On the iPhone, trust your developer profile (Settings → General → VPN &amp; Device Management).</li>
-        </ol>
-        <p style="margin-top:10px">With a free Apple ID the app runs for 7 days; run it again from Xcode to renew it. Your pairings and safe photos stay.</p>
-      </div>
     </details>
     <details>
       <summary>Check that a download is intact (SHA-256)</summary>
       <div class="body">
         <p style="margin-bottom:12px">Windows: <code>certutil -hashfile &lt;file&gt; SHA256</code> · Mac: <code>shasum -a 256 &lt;file&gt;</code></p>
         <div class="hashes">
-          <div><b>Snapshore-Windows-Setup.exe</b><span class="hash">d0105bac5b78f6052ea01f4b9f9651f430bd3b43619c65e129448ebef2f47e56</span></div>
+          <div><b>Snapshore-Windows-Setup.exe</b><span class="hash">fe36554d5bf72f8fc5dd88652951e58541114154ed332d0c841f692e32118174</span></div>
           <div><b>Snapshore-macOS.zip</b><span class="hash">9594adb2d753d741408cea0245c89f9b4fbede259531c56bc1a43f4ec06f279f</span></div>
-          <div><b>Snapshore-Android.apk</b><span class="hash">d0fa18a4372e4e36cc45e8b64d02f6bf30f4cbae606931ac2c1058ed54144963</span></div>
-          <div><b>Snapshore-iOS-unsigned.ipa</b><span class="hash">773bab204aba1bc3defdf922386e637e983b6597744c1e9f6d408657a1630aec</span></div>
+          <div><b>Snapshore-Android.apk</b><span class="hash">01dc485ee6bf164f5ab7b8ba24714c7da0ca46f8b19b38dd3bb12ba66598d804</span></div>
         </div>
       </div>
     </details>
@@ -436,13 +425,31 @@ footer .credit{font-size:12px;line-height:1.6}
   <div class="wrap">
     <div>
       <span class="wordmark"><b>snapshore<i></i></b><small>your photos, at home</small></span>
-      <p style="margin-top:14px">Made by Samuel Sihotang.</p>
+      <p style="margin-top:14px">Made by Samuel Sihotang. <a href="privacy.html">Privacy policy</a></p>
     </div>
     <p class="credit">Photos from Unsplash by Alexey Topolyanskiy, Joseph Barrientos, Linh Nguyen, Andrew Ridley, Christian Joudrey, Kevin Young and Wolfgang Lutz. They stand in for your own.</p>
   </div>
 </footer>
 
 <script>
+// The iPhone interest counter (website/worker/), on Cloudflare.
+const INTEREST_URL = 'https://snapshore-interest.snapshore.workers.dev/interest';
+(function(){
+  // The iPhone card: a live count, one tap per person (the Worker counts an address once; this browser remembers too).
+  var KEY="snapshore.iphoneInterest",btn=document.getElementById("wantBtn"),line=document.getElementById("wantLine"),out=document.getElementById("wantCount");
+  function show(n){out.textContent=n===0?"Be the first to ask":n===1?"1 person wants it on iPhone":n.toLocaleString("en-US")+" people want it on iPhone"}
+  function done(){btn.disabled=true;line.textContent="Thanks, you're counted. News will appear on this page."}
+  var tapped=false;try{tapped=localStorage.getItem(KEY)==="1"}catch(e){}
+  if(tapped)done();
+  fetch(INTEREST_URL).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){show(j.count)}).catch(function(){out.textContent="The count didn't load. Try again later."});
+  btn.addEventListener("click",function(){
+    btn.disabled=true;
+    fetch(INTEREST_URL,{method:"POST"}).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){
+      try{localStorage.setItem(KEY,"1")}catch(e){}
+      done();show(j.count);
+    }).catch(function(){btn.disabled=false;line.textContent="Your tap wasn't saved. Try again."});
+  });
+})();
 (function(){
   var ua=navigator.userAgent||"",p=navigator.platform||"",os="";
   if(/android/i.test(ua))os="android";
@@ -454,9 +461,10 @@ footer .credit{font-size:12px;line-height:1.6}
   if(os){
     var card=document.querySelector('.dev[data-os="'+os+'"]');
     if(card){card.classList.add("me");card.parentNode.insertBefore(card,card.parentNode.firstChild)}
-    document.getElementById("heroLabel").textContent="Download for "+names[os];
     var a=document.getElementById("heroDl");
-    if(files[os]){a.href=files[os];a.setAttribute("download","")}
+    // No iPhone download yet: the hero takes an iPhone to its card and the interest button.
+    if(os==="ios"){document.getElementById("heroLabel").textContent="Get the iPhone app first";a.href="#iphone"}
+    else{document.getElementById("heroLabel").textContent="Download for "+names[os];if(files[os]){a.href=files[os];a.setAttribute("download","")}}
   }
   // The nav pill follows the section in view.
   var links=[].slice.call(document.querySelectorAll(".nav a"));
