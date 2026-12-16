@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Snapshore — Bring your photos home</title>
-<meta name="description" content="Move photos from your phone to your laptop by cable, hotspot or the same Wi-Fi. Every file is checked to be an exact match before anything leaves the phone. No account, no internet, no cloud.">
+<meta name="description" content="Move photos from your phone to your laptop by cable, hotspot or the same Wi-Fi. Every file is checked to be an exact match before anything leaves the phone. No account, no cloud; your photos never pass through a server.">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E100D" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='%230B0B0B'/%3E%3Cpath d='M23.29 50.85Q20.87 50.85 18.65 50.2Q16.44 49.56 14.6 48.36Q12.76 47.18 11.39 45.51L14.95 41.93Q16.58 43.88 18.68 44.83Q20.79 45.79 23.4 45.79Q26 45.79 27.4 44.9Q28.81 44.01 28.81 42.37Q28.81 40.77 27.67 39.87Q26.53 38.98 24.74 38.4Q22.94 37.82 20.94 37.25Q18.95 36.68 17.15 35.76Q15.36 34.83 14.22 33.2Q13.08 31.57 13.08 28.93Q13.08 26.28 14.36 24.34Q15.63 22.42 17.97 21.35Q20.31 20.29 23.56 20.29Q27 20.29 29.69 21.5Q32.39 22.73 34.13 25.13L30.57 28.7Q29.28 27.07 27.48 26.21Q25.67 25.35 23.37 25.35Q20.98 25.35 19.7 26.2Q18.41 27.05 18.41 28.5Q18.41 29.96 19.55 30.78Q20.69 31.6 22.48 32.14Q24.28 32.68 26.27 33.27Q28.26 33.85 30.06 34.84Q31.86 35.83 32.99 37.5Q34.13 39.16 34.13 41.9Q34.13 46.02 31.2 48.44Q28.28 50.85 23.29 50.85Z' fill='%23FFFFFF'/%3E%3Ccircle cx='47' cy='17' r='7.14' fill='%23ACE279'/%3E%3C/svg%3E">
@@ -259,7 +259,7 @@ footer .credit{font-size:12px;line-height:1.6}
         </div>
         <ul>
           <li><svg class="ico"><use href="#i-shield"/></svg>Every file checked to be an exact match</li>
-          <li><svg class="ico"><use href="#i-wifi"/></svg>Works with no internet</li>
+          <li><svg class="ico"><use href="#i-wifi"/></svg>Moving photos works with no internet</li>
           <li><svg class="ico"><use href="#i-trash"/></svg>Deletes only through your phone's Trash</li>
         </ul>
       </aside>
@@ -345,7 +345,7 @@ footer .credit{font-size:12px;line-height:1.6}
         <div class="well"><svg class="ico"><use href="#i-laptop"/></svg></div>
         <h3>Windows</h3>
         <p class="req">Windows 10 or 11, 64-bit.</p>
-        <p class="meta">Snapshore-Windows-Setup.exe · 41.3 MB · v1.44.0</p>
+        <p class="meta">Snapshore-Windows-Setup.exe · 41.3 MB · v1.45.0</p>
         <a class="btn dark block arrow" href="Snapshore-Windows-Setup.exe" download>Download .exe<span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
       </div>
       <div class="card dev" data-os="mac">
@@ -353,7 +353,7 @@ footer .credit{font-size:12px;line-height:1.6}
         <div class="well"><svg class="ico"><use href="#i-laptop"/></svg></div>
         <h3>Mac</h3>
         <p class="req">macOS 13 or later. One app for Apple Silicon and Intel.</p>
-        <p class="meta">Snapshore-macOS.zip · 54.6 MB · v1.43.0</p>
+        <p class="meta">Snapshore-macOS.zip · 54.6 MB · v1.45.0</p>
         <a class="btn dark block arrow" href="Snapshore-macOS.zip" download>Download .zip<span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
       </div>
       <div class="card dev" data-os="android">
@@ -361,7 +361,7 @@ footer .credit{font-size:12px;line-height:1.6}
         <div class="well"><svg class="ico"><use href="#i-phone"/></svg></div>
         <h3>Android</h3>
         <p class="req">Android 12 or later. Snapshore is being submitted to Google Play; until it's there, get the APK here.</p>
-        <p class="meta">Snapshore-Android.apk · 2.7 MB · v1.44.0</p>
+        <p class="meta">Snapshore-Android.apk · 3.2 MB · v1.45.0</p>
         <a class="btn dark block arrow" href="Snapshore-Android.apk" download>Download .apk<span class="circle"><svg class="ico"><use href="#i-download"/></svg></span></a>
       </div>
       <div class="card dev" data-os="ios" id="iphone">
@@ -377,7 +377,7 @@ footer .credit{font-size:12px;line-height:1.6}
 
     <div class="warnbox">
       <svg class="ico"><use href="#i-alert"/></svg>
-      <p><b>Not signed by a paid developer account yet.</b> Windows and Mac ask once before they open Snapshore; the steps below show the way through. Version 1.44.0, last updated 16 December 2026.</p>
+      <p><b>Not signed by a paid developer account yet.</b> Windows and Mac ask once before they open Snapshore; the steps below show the way through. Version 1.45.0, last updated 16 December 2026.</p>
     </div>
 
     <details>
@@ -411,9 +411,9 @@ footer .credit{font-size:12px;line-height:1.6}
       <div class="body">
         <p style="margin-bottom:12px">Windows: <code>certutil -hashfile &lt;file&gt; SHA256</code> · Mac: <code>shasum -a 256 &lt;file&gt;</code></p>
         <div class="hashes">
-          <div><b>Snapshore-Windows-Setup.exe</b><span class="hash">3373b6e23a9a34b07a920ce7325bc0ed83292bc619b57d3a27ac0d7ce546b40e</span></div>
-          <div><b>Snapshore-macOS.zip</b><span class="hash">9594adb2d753d741408cea0245c89f9b4fbede259531c56bc1a43f4ec06f279f</span></div>
-          <div><b>Snapshore-Android.apk</b><span class="hash">15dbc76172340d1cbbc0a2cc580ce7bd1c5a91508d9f8c95474c6a48a3f3b96f</span></div>
+          <div><b>Snapshore-Windows-Setup.exe</b><span class="hash">4cd7c4b1eb99ed62616577903c5fc043b2ddca11267c2b2bb042726a6b43d9d1</span></div>
+          <div><b>Snapshore-macOS.zip</b><span class="hash">608393f3010c98252e9c051de2cb381f8f5cb8e2a629f6818694cf92eb198566</span></div>
+          <div><b>Snapshore-Android.apk</b><span class="hash">d2cdf86a324b5f60612e504f6d0bac10e1298e88d0e9514fc090261f08ac8abd</span></div>
         </div>
       </div>
     </details>

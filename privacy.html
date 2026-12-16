@@ -52,7 +52,7 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-si
 <main>
 <a class="wordmark" href="index.html" aria-label="Snapshore home">snapshore<i></i></a>
 <h1>Snapshore privacy policy</h1>
-<p class="date">Effective December 14, 2026.</p>
+<p class="date">Effective December 16, 2026.</p>
 
 <p class="lead">Your photos stay yours. Snapshore moves photos and videos from your phone straight to your own laptop over your local network. There is no account, no cloud, no ads and no tracking. We never receive your photos.</p>
 
@@ -67,17 +67,18 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-si
 </ul>
 
 <h2>Where your photos go</h2>
-<p>Only to your laptop. The phone opens no connection to anywhere: the laptop you paired with fetches the files from the phone, by cable, hotspot or the same Wi-Fi. The connection is encrypted (TLS) and tied to the phone you paired. Other laptops on the same network can see only your phone's name.</p>
+<p>Only to your laptop. Your photos and videos never go to Snapshore or anyone else: the laptop you paired with fetches the files from the phone, by cable, hotspot or the same Wi-Fi. The connection is encrypted (TLS) and tied to the phone you paired. Other laptops on the same network can see only your phone's name.</p>
 
 <h2>What is stored</h2>
-<p>Everything is stored on your own devices, not on our servers.</p>
+<p>Your photos are stored only on your own devices. To keep your Android count and plan, Snapshore's server stores a few numbers only, described below.</p>
 <ul>
 <li>Phone: its encryption key, the laptops you paired with, and a note of which photos are already safe on a laptop. These are left out of the phone's cloud backup.</li>
+<li>Snapshore's server (Android only): a one-way scrambled code of your phone's Android ID, how many files it has moved, and your plan. It is kept so your count and plan survive reinstalling the app. No photo, file name or place is sent.</li>
 <li>Laptop: the copies of your photos and videos in the folder you chose, and what the app builds from them: thumbnails, albums, favourites, descriptions, tags, places, and the face groups shown on People. All of it is computed and kept on that laptop.</li>
 </ul>
 
 <h2>When the apps use the internet</h2>
-<p>Moving photos never uses the internet. The phone apps contact no server. One exception: when you agree on the laptop, the iPhone asks iOS to download, from your own iCloud Photos, a photo kept only in iCloud, then sends it to the laptop. The laptop app connects only to:</p>
+<p>Moving photos never uses the internet. The iPhone app contacts no server. The Android app contacts only Snapshore's own server, snapshore-plans.snapshore.workers.dev, to keep count of the files on your plan and to check a purchase with Google Play. It sends the number of files moved, the current week, your plan and a one-way scrambled code of your phone's Android ID; never a photo, a file name or a place. Purchases are paid in Google Play and handled under Google's privacy policy. One exception for photos: when you agree on the laptop, the iPhone asks iOS to download, from your own iCloud Photos, a photo kept only in iCloud, then sends it to the laptop. The laptop app connects only to:</p>
 <ul>
 <li>Check for a new version at snapshore.samz.my.id.</li>
 <li>Fetch the street map for Places from tiles.openfreemap.org, only for the area you are looking at. Maps fetched once are kept on the laptop.</li>
@@ -93,10 +94,10 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-si
 <p>No account. No ads. No analytics or crash reporting. We don't sell or share data, because we don't receive yours.</p>
 
 <h2>Deleting your data</h2>
-<p>As everything is on your devices, you're in control. Uninstall the phone app to remove its pairings and notes. On the laptop, uninstall the app, and remove your photo folder if you wish.</p>
+<p>As everything is on your devices, you're in control. Uninstall the phone app to remove its pairings and notes. On the laptop, uninstall the app, and remove your photo folder if you wish. To erase the count and plan kept for your Android phone, open an issue at <a href="https://github.com/samuelsihotang1/snapshore-download/issues">github.com/samuelsihotang1/snapshore-download/issues</a> and we delete them. Purchases and their receipts stay with Google Play.</p>
 
 <h2>Children</h2>
-<p>Snapshore collects no personal data from anyone, including children.</p>
+<p>Snapshore collects no personal data from anyone, including children. The Android app sends only the one-way scrambled code of the phone's ID and its file count described above; neither is used to identify a person.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version and its effective date appear on this page.</p>
