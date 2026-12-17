@@ -4,15 +4,15 @@
   "files": {
     "windows": {
       "file": "Snapshore-Windows-Setup.exe",
-      "version": "1.46.0",
-      "size": 41278818,
-      "sha256": "3fc79ef02615ce5684daf37cd63314f09dee0d26a61fd8f6f91be744dabc26ee"
+      "version": "1.46.1",
+      "size": 41278819,
+      "sha256": "d752d8ff7924be3f96c3d8f6eea1063e5a29f2939ac680a69009f7153cfd5f70"
     },
     "macos": {
       "file": "Snapshore-macOS.zip",
-      "version": "1.45.0",
-      "size": 54616557,
-      "sha256": "608393f3010c98252e9c051de2cb381f8f5cb8e2a629f6818694cf92eb198566"
+      "version": "1.46.1",
+      "size": 54627324,
+      "sha256": "eb8f60cada0f121e1d1bb8dc9ee0addbfd59ffd99e42add874cb915ee371ec24"
     },
     "android": {
       "file": "Snapshore-Android.apk",
