@@ -1,5 +1,5 @@
 {
-  "version": "1.46.0",
+  "version": "1.46.1",
   "published": "2026-12-17",
   "files": {
     "windows": {
@@ -16,10 +16,10 @@
     },
     "android": {
       "file": "Snapshore-Android.apk",
-      "version": "1.46.0",
-      "size": 3171884,
-      "sha256": "6930a1838a681e87399d0701d0179fa7a7d98bb87b62e0c2a9c73be548830e1a",
-      "versionCode": 83
+      "version": "1.46.1",
+      "size": 3173716,
+      "sha256": "b787b678288390d905b069466cb2f3de0765a9dcbc6049f962ebeabcfeda593d",
+      "versionCode": 84
     }
   }
 }
