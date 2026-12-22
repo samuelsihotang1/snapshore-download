@@ -1,12 +1,12 @@
 {
-  "version": "1.48.0",
+  "version": "1.48.1",
   "published": "2026-12-22",
   "files": {
     "windows": {
       "file": "Snapshore-Windows-Setup.exe",
-      "version": "1.48.0",
-      "size": 41323979,
-      "sha256": "ff545706815656872c0879e209c0159a26ed21e2a92441e7f8d23ee0d28ef7c5"
+      "version": "1.48.1",
+      "size": 41324551,
+      "sha256": "97119281eff922abfdc40948281c47bd78388acbb71529cf60fd2ea0ab915688"
     },
     "macos": {
       "file": "Snapshore-macOS.zip",
